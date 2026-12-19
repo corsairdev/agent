@@ -15,7 +15,7 @@ The guardrails aren't instructions to the agent, but they're permissions built i
 ## Quick Start
 
 ```bash
-git clone https://https://github.com/corsairdev/agent corsair
+git clone https://github.com/corsairdev/agent.git corsair
 cd corsair
 claude setup
 ```
